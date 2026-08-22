@@ -1,6 +1,6 @@
-# 🥽 Entregas Electivo VR FAU
+# 🥽 Entregas Realidad Virtual para Diseño y Arquitectura
 
-Repositorio que reúne las entregas finales del curso **Realidad Virtual** de la **Facultad de Arquitectura y Urbanismo (FAU), Universidad de Chile**.
+Repositorio que reúne las entregas finales del curso **Realidad Virtual para Diseño y Arquitectura** de la **Facultad de Arquitectura y Urbanismo (FAU), Universidad de Chile**.
 
 Cada proyecto corresponde a un **habitáculo virtual** modelado en **Blender** y optimizado para su visualización en dispositivos de **Realidad Virtual (VR)**.
 
@@ -9,17 +9,20 @@ Cada proyecto corresponde a un **habitáculo virtual** modelado en **Blender** y
 ---
 
 ## 📚 Información del curso
+Nombre del curso: Realidad Virtual para Diseño y Arquitectura  
 
 | Carrera | Código |
 |---------|--------|
 | Arquitectura | **AUA60107-1** |
 | Diseño | **AUDIV022-1** |
 
-**Profesor:** Bruno Rossi  
-**Facultad:** Facultad de Arquitectura y Urbanismo (FAU)  
-**Universidad:** Universidad de Chile
+Impartido por los profesores:  
+- Bruno Rossi (Instructor)
+- Mauricio Loyola (Profesor tutor)
 
-Este curso forma parte de las actividades docentes desarrolladas por el **Laboratorio de Realidad Virtual (LabRV FAU)**, dedicado a la investigación y docencia en tecnologías inmersivas aplicadas a la arquitectura y el diseño.
+**Facultad:** Facultad de Arquitectura y Urbanismo (FAU)  
+**Unidad académica:** Escuela de Pregrado | Carrera de Diseño  
+**Universidad:** Universidad de Chile
 
 ---
 
@@ -49,7 +52,7 @@ Los modelos fueron desarrollados para experiencias inmersivas en Realidad Virtua
 
 ## 📜 Créditos
 
-Todos los modelos pertenecen a sus respectivos autores y fueron desarrollados como parte del electivo de arquitectura y diseño de **Realidad Virtual** de la **Facultad de Arquitectura y Urbanismo, Universidad de Chile**.
+Todos los modelos pertenecen a sus respectivos autores y fueron desarrollados como parte del curso "Realidad Virtual para Diseño y Arquitectura" de la **Universidad de Chile**.
 
 Este repositorio tiene fines exclusivamente académicos y de difusión del trabajo realizado durante el curso.
 
@@ -57,6 +60,6 @@ Este repositorio tiene fines exclusivamente académicos y de difusión del traba
 
 <div align="center">
 
-**Electivo de Realidad Virtual • FAU • Universidad de Chile**
+**Realidad Virtual para Diseño y Arquitectura • Facultad de Arquitectura y Urbanismo • Universidad de Chile**
 
 </div>
